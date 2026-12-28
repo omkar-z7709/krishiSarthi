@@ -19,6 +19,12 @@ function Layout() {
             <NavLink to="/" end>
               Chat
             </NavLink>
+            <NavLink to="/sources">
+              Sources
+            </NavLink>
+            <NavLink to="/upload">
+              Upload
+            </NavLink>
           </nav>
         </div>
       </header>
